@@ -1,7 +1,6 @@
 #278. First Bad Version
 
 #Brute-force approach
-# Define the first bad version
 bad = 4
 
 # API function
