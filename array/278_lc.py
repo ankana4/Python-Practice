@@ -3,7 +3,6 @@
 #Brute-force approach
 bad = 6
 
-# API function
 def isBadVersion(version):
     return version >= bad
 
