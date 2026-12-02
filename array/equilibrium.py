@@ -5,7 +5,6 @@ before that index is the same as the sum of elements after it.
 Return -1 if no such point exists.
 '''
 #Brute-force approach
-
 def equilibriumPoint(arr):
     n=len(arr)
     for i in range(0, n):
