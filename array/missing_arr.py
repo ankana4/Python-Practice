@@ -1,5 +1,4 @@
-'''
-Given an array arr[] of size n - 1 containing distinct integers in the range [1, n]. 
+'''Given an array arr[] of size n - 1 containing distinct integers in the range [1, n]. 
 The array represents a permutation of the integers from 1 to n with exactly one element missing.
 
 Find and return the missing element.
