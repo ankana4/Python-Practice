@@ -18,4 +18,9 @@ for i in range(0, n):
     for j in range(n, i, -1):
         print(num, end="")
         num += 1
-    print()        
+    print()   
+
+for i in range(6, 1, -1):
+    for j in range(1, i):
+        print(j, end="")
+    print()         
