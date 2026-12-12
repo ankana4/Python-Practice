@@ -14,4 +14,24 @@ y = [ 5, 6, 5, 3 ]
 n=len(x)
 print(distanceSum(x, y, n))
  
+ 
+#Approach 2: Sorting and prefix sum
+def sumOfDistance(arr):
+    arr.sort()
+    total=0
+    prefixSum=0
+    
+    for i in range(len(arr)):
+        total+=i*arr[i]-prefixSum
+        prefixSum+=arr[i]
+    return total
+
+points = [(-1, 5), (1, 6), (3, 5), (2, 3)]
+x=[]
+y=[]
+for point in points:
+    x.append(point[0])
+    y.append(point[1])
+result=sumOfDistance(x)+sumOfDistance(y)
+print(result)        
             
