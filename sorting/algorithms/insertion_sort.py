@@ -1,4 +1,5 @@
 #Insertion sort algorithm
+#Time complexity for worst and average -> 0(n^2) and best is 0(n)
 
 arr=[14, 9, 15, 12, 6, 8, 13]
 n=len(arr)
