@@ -1,4 +1,5 @@
 #Selection sort algorithm
+#Time complexity - 0(n^2)
 
 arr=[13, 46, 24, 52, 20, 9]
 n=len(arr)
@@ -14,4 +15,4 @@ def selection_sort(arr):
 
 arr=arr=[13, 46, 24, 52, 20, 9]
 print(selection_sort(arr))     
-            
+        
