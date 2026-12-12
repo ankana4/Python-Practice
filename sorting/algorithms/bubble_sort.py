@@ -1,5 +1,5 @@
 #Bubble Sort algorithm
-
+#Worst and average time complexity - 0(n^2) and best is 0(n)
 arr=[13, 46, 24, 52, 20, 9]
 n=len(arr)
 
