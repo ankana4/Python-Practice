@@ -11,7 +11,7 @@ def merge(arr, left, mid, right):
     
     left_index=0
     right_index=0        
-    temp_index=0
+    temp_index=left
     
     while left_index<len(left_part) and right_index<len(right_part):
         if left_part[left_index]<=right_part[right_index]:
