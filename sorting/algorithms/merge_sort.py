@@ -48,6 +48,6 @@ def merge_sort(arr):
     merge_sort_helper(arr, 0, n-1)
     return arr
 
-arr=[1]
+arr=[3, 2, 4, 1, 3]
 answer=merge_sort(arr)
 print(answer)                   
