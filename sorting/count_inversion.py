@@ -54,7 +54,7 @@ def merge_sort_helper(arr, left, right):
     count=0
     if left>=right:
         return 0
-    mid=left+(right-left)//2 
+    mid=(left+right)//2
     
     count+=merge_sort_helper(arr, left, mid)
     count+=merge_sort_helper(arr, mid+1, right)
