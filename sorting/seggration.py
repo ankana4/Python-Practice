@@ -23,3 +23,22 @@ def seggregateEvenOdd(arr):
 arr=[5, 8, 3, 2, 9, 4, 1, 6]
 print(seggregateEvenOdd(arr))
                             
+                         
+#Better approach
+def seggregateEvenOdd(arr):
+    n=len(arr)
+    arr.sort()
+    result=[]
+    for i in range(0, n):
+        if arr[i]%2==0:
+            result.append(arr[i])
+    for i in range(0, n):
+        if arr[i]%2==0:
+            result.append(arr[i])
+            
+    arr[:] = result
+    return arr         
+                                                
+arr=[5, 8, 3, 2, 9, 4, 1, 6]
+print(seggregateEvenOdd(arr))
+                                                                            
