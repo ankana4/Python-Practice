@@ -33,7 +33,7 @@ def seggregateEvenOdd(arr):
         if arr[i]%2==0:
             result.append(arr[i])
     for i in range(0, n):
-        if arr[i]%2==0:
+        if arr[i]%2!=0:
             result.append(arr[i])
             
     arr[:] = result
@@ -52,5 +52,5 @@ def seggregateEvenOdd(arr):
     return arr                                                                            
 
 arr=[12, 34, 45, 9, 8, 90, 3]
-print(seggregateEvenOdd(arr))
+# print(seggregateEvenOdd(arr))
                     
