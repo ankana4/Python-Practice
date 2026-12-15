@@ -9,3 +9,14 @@ def fact_of_n(n):
 
 n = int(input("Enter a number: "))
 print(fact_of_n(n))
+
+#Another way to solve this factorial
+def factorial(n):
+    if n==0:
+        return 1
+    if n==1:
+        return 1
+    ans=n*factorial(n-1)
+    return ans
+n=int(input("Enter a number: "))
+print(factorial(n))
