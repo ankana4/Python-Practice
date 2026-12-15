@@ -9,3 +9,14 @@ def sum_of_naturals(n):
 
 n = int(input("Enter a number: "))
 print(sum_of_naturals(n))
+
+#Another way to process it using recursion
+def NnumbersSum(n):
+    if n==0:
+        return 0
+    if n==1:
+        return 1
+    ans=n+NnumbersSum(n-1)
+    return ans
+n=int(input("Enter a number: "))
+print(NnumbersSum(n))
