@@ -38,3 +38,22 @@ def permutations(nums):
 
 nums=[1, 2, 3]
 print(permutations(nums))    
+
+
+#Second Approach
+def generate_permutation(nums, index, result):
+    n=len(nums)
+    if index==n:
+        result.append(nums.copy())
+        return
+    for i in range(index, n):
+        nums[index], nums[i] = nums[i], nums[index]
+        generate_permutation(nums, index+1, result)
+        nums[index], nums[i] = nums[i], nums[index]
+def permute(nums):
+    result=[]
+    generate_permutation(nums, 0, result)
+    return result
+nums=[1, 2, 3]
+print(permute(nums))     
+        
