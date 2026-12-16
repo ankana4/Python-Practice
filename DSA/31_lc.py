@@ -16,4 +16,28 @@ def nextPermutations(nums):
                 nums[:]=all_permutations[i+1]
             break
         
-                 
+#using two-ponters and greedy algorithm approach
+def nextPermutation(nums):
+    index=-1
+    n=len(nums)
+    for i in range(n-2, -1, -1):
+        if nums[i]<nums[i+1]:
+            index=i
+            break
+    if index==-1:
+        nums.reverse()
+        return
+    for i in range(n-1, index, -1):
+        if nums[i]>nums[index]:
+            nums[i], nums[index] = nums[index], nums[i]
+            break
+    left=index+1
+    right=n-1
+    while left<right:
+        nums[left], nums[right] = nums[right], nums[left]
+        left+=1
+        right-=1
+    return nums
+nums=[2, 1, 5, 4, 3, 0, 0]
+print(nextPermutation(nums))        
+            
