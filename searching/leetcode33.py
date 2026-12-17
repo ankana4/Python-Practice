@@ -5,28 +5,30 @@ The array is rotated at some pivot point that is unknown.
 Find the index at which k is present and if k is not present return -1.
 '''
 
-
-def rotatedArray(arr, x)->int:
+def search(arr, target):
+    n=len(arr)
     low=0
-    high=len(arr)-1
+    high=n-1
     
     while low<=high:
         mid=(low+high)//2
-        if arr[mid] == x:
+        if arr[mid]==target:
             return mid
         if arr[low]<=arr[mid]:
-            if arr[low]<=x and x<=arr[mid]:
+            if arr[low]<=target and target<arr[mid]:
                 high=mid-1
             else:
-                low=mid+1    
-        elif arr[mid]<=x and x<=arr[high]:
-            low=mid+1
+                low=mid+1
         else:
-            high=mid-1
+            if arr[mid]<target <=arr[high]:
+                low=mid+1
+            else:
+                high=mid-1
     return -1
-ra=rotatedArray([7, 8, 9, 10, 11, 1, 2, 3, 4, 5, 6], 0)
-print(ra)
-                            
+arr=[4,5,6,7,0,1,2]
+target=0                     
+print(search(arr, target))            
+                                    
 
         
     
