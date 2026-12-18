@@ -1,5 +1,6 @@
 #50. Pow(x, n)
 
+#Brute force appraoch
 def myPow(x, n):
     if n==0:
         return 1
