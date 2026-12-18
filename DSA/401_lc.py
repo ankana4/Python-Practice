@@ -1,6 +1,6 @@
 #401. Binary Watch
 
-#Brute-force approach
+#Approach-1
 def readBinarywatch(turnedOn):
     result=[]
     for hour in range(0, 12):
