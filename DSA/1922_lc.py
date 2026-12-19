@@ -1,6 +1,6 @@
 #1922. Count Good 
 
-
+#Brute-force approach
 def countGoodNumbers(n):
     mod=10**9+7
     ans=1
