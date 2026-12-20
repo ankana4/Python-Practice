@@ -11,4 +11,21 @@ def isprefixString(s, words):
 
 s = "iloveleetcode"
 words = ["i","love","leetcode","apples"]    
+# print(isprefixString(s, words))
+
+#Two-pointer approach
+def isprefixString(s, words):
+    i=0
+    m=len(s)
+    for word in words:
+        for j in range(0, len(word)):
+            if i==m or s[i]!=word[j]:
+                return False
+            i+=1
+        if i==m:
+            return True
+    return False
+        
+s = "iamqueen"
+words = ["i","am","queen","apples"]          
 print(isprefixString(s, words))
