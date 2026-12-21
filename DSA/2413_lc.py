@@ -9,3 +9,12 @@ def smallestEvenMultiple(n):
         i+=1
 n=6
 print(smallestEvenMultiple(n))         
+
+#Optimal approach
+def smallestEvenMultiple(n):
+    if n%2==0:
+        return n
+    else:
+        return 2*n
+n=5
+print(smallestEvenMultiple(n))    
