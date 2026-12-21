@@ -1,5 +1,6 @@
 #22. Generate Parentheses
 
+#Brute-force approach
 from itertools import product
 
 def isValid(s):
