@@ -24,3 +24,21 @@ def generateParenthesis(n):
 
 n=2
 print(generateParenthesis(n))
+
+#Approach - Backtracking with string
+
+def generateParenthesis(n):
+    result=[]
+    def backtrack(openCount, closecount, current):
+        if openCount==n and closecount==n:
+            result.append(current)
+            return
+        if openCount<n:
+            backtrack(openCount+1, closecount, current+"(")
+        if closecount<openCount:
+            backtrack(openCount, closecount+1, current+")")
+    backtrack(0, 0, "")
+    return result
+
+n=2
+print(generateParenthesis(n))
