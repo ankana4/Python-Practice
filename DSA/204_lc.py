@@ -15,3 +15,18 @@ def countPrimes(n):
     return sum(isPrime)
 n=10
 print(countPrimes(n))            
+
+#Brute-force approach
+def countPrimes(n):
+    count=0
+    for i in range(2, n):
+        isPrime=True
+        for j in range(2, i):
+            if i%j==0:
+                isPrime=False
+                break
+        if isPrime:
+            count+=1
+    return count
+n=10
+print(countPrimes(n))             
