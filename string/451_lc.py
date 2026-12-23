@@ -21,4 +21,26 @@ def frequencySort(s):
     return rev
 
 s="Aabb"
-print(frequencySort(s))                    
+print(frequencySort(s)) 
+
+#Optimal approach - bucket sort approach
+def frequencySort(s):
+    temp_dict={}
+    for ch in s:
+        if ch not in temp_dict:
+            temp_dict[ch]=1
+        else:
+            temp_dict[ch]+=1
+    n=len(s)
+    buckets=[]
+    for _ in range(n+1):
+        buckets.append([])
+    for k, v in temp_dict.items():
+        buckets[v].append(k) 
+    rev=[]
+    for i in range(n, 0, -1):
+        for ch in buckets[i]:
+            rev.append(ch*i)
+    return ''.join(rev)
+s="tree"
+print(frequencySort(s))                                           
