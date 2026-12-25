@@ -10,7 +10,7 @@ def findmaximumConsecutives(nums):
             maxi=max(maxi, count)
         else:
             count=0
-    return count
+    return maxi
 
 nums = [1,1,0,1,1,1]
 print(findmaximumConsecutives(nums=nums))        
