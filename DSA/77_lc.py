@@ -19,3 +19,22 @@ n=4
 k=2
 print(combine(n, k))    
             
+#Optimal approach
+def combine(n, k):
+    result=[]
+    temp=[]
+    def backtrack(start):
+        if len(temp)==k:
+            result.append(temp.copy())
+            return
+        remaining=k-len(temp)
+        for i in range(start, n-remaining+2):
+            temp.append(i)
+            backtrack(i+1)
+            temp.pop()
+    backtrack(1)
+    return result
+n=4
+k=2
+print(combine(n, k))        
+                     
