@@ -13,3 +13,19 @@ def arrayManipulation(n, queries):
 n=5
 queries=[[1, 2, 100], [2, 5, 100], [3, 4, 100]]     
 print(arrayManipulation(n, queries)) 
+
+#Optimal approach - array and prefixsum
+def arrayManipulation(n, queries):
+    diff=[0]*(n+1)
+    for a, b, k in queries:
+        diff[a-1]+=k
+        diff[b]-=k
+    current=0
+    maxi=0
+    for i in range(n):
+        current+=diff[i]
+        maxi=max(maxi, current)
+    return maxi
+n=10
+queries=[[1, 5, 3], [4, 8, 7], [6, 9, 1]]
+print(arrayManipulation(n, queries))        
