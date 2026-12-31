@@ -1,5 +1,6 @@
 #719. Find K-th Smallest Pair Distance
 
+#Brute-force approach
 def smallestDistancePair(nums, k):
     distances = []
 
