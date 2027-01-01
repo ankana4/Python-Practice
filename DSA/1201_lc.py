@@ -14,3 +14,23 @@ a=2
 b=3
 c=5
 print(nthUglyNumber(n, a, b, c))        
+
+
+#Three-pointer approach
+def nthUglyNumber(n, a, b, c):
+    i=j=k=1
+    for _ in range(n):
+        ugly=min(a*i, b*j, c*k)
+        if ugly==a*i:
+            i+=1
+        if ugly==b*j:
+            j+=1
+        if ugly==c*k:
+            k+=1
+    return ugly
+
+n = 5
+a = 2
+b = 11
+c = 13                
+print(nthUglyNumber(n, a, b, c))  
